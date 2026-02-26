@@ -109,8 +109,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/nihal07g/SmartCartia-AI-Powered-E-Commerce-Platform.git
-cd SmartCartia-AI-Powered-E-Commerce-Platform
+git clone https://github.com/farhanAhmed113/SmartCartia_AI-Powered-E-Commerce-Platform.git
+cd SmartCartia_AI-Powered-E-Commerce-Platform
 ```
 
 ### 2. Install Dependencies
